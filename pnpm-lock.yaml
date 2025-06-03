@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@aarc-xyz/eth-connector':
-        specifier: 0.1.9
-        version: 0.1.9(@rainbow-me/rainbowkit@2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17)))(@tanstack/react-query@5.76.1(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))
+        specifier: 0.2.0
+        version: 0.2.0(@rainbow-me/rainbowkit@2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17)))(@tanstack/react-query@5.76.1(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))
       '@aarc-xyz/fundkit-web-sdk':
-        specifier: 0.1.9
-        version: 0.1.9
+        specifier: 0.2.0
+        version: 0.2.0
       '@rainbow-me/rainbowkit':
         specifier: ^2.2.1
         version: 2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))
@@ -87,18 +87,18 @@ importers:
 
 packages:
 
-  '@aarc-xyz/eth-connector@0.1.9':
-    resolution: {integrity: sha512-6l7rJqhQDbIkcVg8NqZ15M3/H3EnkDSuCtbPXjlKluNZHnlT5k/zQyPWgSyzDsfJrlbcjG5OXwrcpmwWrzn1PQ==}
+  '@aarc-xyz/eth-connector@0.2.0':
+    resolution: {integrity: sha512-fsFH0dq8eBE2fQoH9ly8VGrIgpUZqbGimQC9lXc1MTLiLwcqBXBMfc6GpxX4pZmWfLekBGcoJS3fCE5gOkwhww==}
     peerDependencies:
       '@rainbow-me/rainbowkit': ^2.2.0
       '@tanstack/react-query': ^5.62.10
       react: '>=18 <20'
       react-dom: '>=18 <20'
-      viem: ^2.21.53
-      wagmi: ^2.9.0
+      viem: ^2.29.2
+      wagmi: 2.14.9
 
-  '@aarc-xyz/fundkit-web-sdk@0.1.9':
-    resolution: {integrity: sha512-aWiT6eqP3H7w1xvferkdEXyxNSmX2hEm2vPysWf+Q3duHZKjke0GOljt1ktHsfLZbx7VTGl72PNvSHmNrSpueA==}
+  '@aarc-xyz/fundkit-web-sdk@0.2.0':
+    resolution: {integrity: sha512-edeZnepqCTkARoMDLdj1HIbiTsgFn9aq9O32ej/4UW1hp4jX2RIIsxNBn2xkoy0jGufwHxhtW+tqZ8kPZpfHag==}
 
   '@adraffy/ens-normalize@1.10.1':
     resolution: {integrity: sha512-96Z2IP3mYmF1Xg2cDm8f1gWGf/HUVedQ3FMifV4kG/PQ4yEP51xDtRAEfhVNt5f/uzpNkZHwWQuUcu6D6K+Ekw==}
@@ -4201,7 +4201,7 @@ packages:
 
 snapshots:
 
-  '@aarc-xyz/eth-connector@0.1.9(@rainbow-me/rainbowkit@2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17)))(@tanstack/react-query@5.76.1(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))':
+  '@aarc-xyz/eth-connector@0.2.0(@rainbow-me/rainbowkit@2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17)))(@tanstack/react-query@5.76.1(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))':
     dependencies:
       '@rainbow-me/rainbowkit': 2.2.5(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(babel-plugin-macros@3.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(wagmi@2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17))
       '@tanstack/react-query': 5.76.1(react@18.3.1)
@@ -4210,7 +4210,7 @@ snapshots:
       viem: 2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17)
       wagmi: 2.15.4(@tanstack/query-core@5.76.0)(@tanstack/react-query@5.76.1(react@18.3.1))(@types/react@18.3.22)(bufferutil@4.0.9)(react@18.3.1)(typescript@5.8.3)(utf-8-validate@5.0.10)(viem@2.30.0(bufferutil@4.0.9)(typescript@5.8.3)(utf-8-validate@5.0.10)(zod@3.25.17))(zod@3.25.17)
 
-  '@aarc-xyz/fundkit-web-sdk@0.1.9': {}
+  '@aarc-xyz/fundkit-web-sdk@0.2.0': {}
 
   '@adraffy/ens-normalize@1.10.1': {}
 
